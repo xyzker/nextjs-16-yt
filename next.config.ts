@@ -11,12 +11,7 @@ const nextConfig: NextConfig = {
         port: "",
       },
       {
-        hostname: "grateful-mosquito-699.convex.cloud",
-        protocol: "https",
-        port: "",
-      },
-      {
-        hostname: "lovable-bloodhound-237.convex.cloud",
+        hostname: "friendly-oyster-72.convex.cloud",
         protocol: "https",
         port: "",
       },
